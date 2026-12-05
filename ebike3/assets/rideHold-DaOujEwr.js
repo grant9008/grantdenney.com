@@ -1,0 +1,7 @@
+import{m as e}from"./dom-B_TTuRNc.js";var t=`
+.ebs-ridehold{position:fixed;inset:0;z-index:44;display:grid;place-items:center;background:linear-gradient(180deg,rgba(8,10,16,.3),rgba(8,10,16,.75));
+  touch-action:none;-webkit-tap-highlight-color:transparent;cursor:pointer}
+html.ebs-holding .ebs-gear{visibility:hidden}
+.ebs-ridehold button{font:italic 900 clamp(26px,7vh,52px)/1 'Avenir Next Condensed','Roboto Condensed','Arial Narrow','sans-serif-condensed',Impact,system-ui,sans-serif;
+  padding:.18em .9em;color:#111;background:#ffd21f;border:3px solid #111;border-radius:10px;box-shadow:0 6px 0 #111;cursor:pointer;letter-spacing:.02em}
+`,n=!1;function r(r,i){if(!n){n=!0;let e=document.createElement(`style`);e.textContent=t,document.head.appendChild(e)}let a=document.createElement(`div`);a.className=`ebs-ridehold`;let o=document.createElement(`button`);o.type=`button`,o.textContent=r.ctx.isMobile?`TAP TO RIDE`:`CLICK TO RIDE`,a.appendChild(o),e(a);let s=!1,c=e=>{if(!s){s=!0,e?.preventDefault(),window.removeEventListener(`keydown`,l,!0),a.remove(),document.documentElement.classList.remove(`ebs-holding`);try{r.ctx.services.audio.unlock()}catch{}r.restart(),i?.()}},l=e=>{!e.repeat&&(e.code===`Enter`||e.code===`Space`||/^Key[WR]$|^Arrow/.test(e.code))&&(e.stopPropagation(),c(e))};a.addEventListener(`click`,c),window.addEventListener(`keydown`,l,!0),document.body.appendChild(a),document.documentElement.classList.add(`ebs-holding`)}export{r as t};
