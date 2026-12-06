@@ -1,4 +1,4 @@
-import{i as e}from"./note-C3Y0qII4.js";import{m as t}from"./dom-B_TTuRNc.js";import{unlimitedPriceText as n,unlimitedStoreTap as r}from"./livesCard-DRT7ZDIl.js";var i=[`NO LIVES TO LOSE`,`NO ADS, EVER`,`WATCH AND RACE THE WORLD'S BEST RUNS`],a=`'Avenir Next Condensed','Roboto Condensed','Arial Narrow','sans-serif-condensed',Impact,system-ui,sans-serif`,o=`
+import{i as e}from"./note-C3Y0qII4.js";import{m as t}from"./dom-B_TTuRNc.js";import{unlimitedPriceText as n,unlimitedStoreTap as r}from"./livesCard-CITgupnd.js";var i=[`NO LIVES TO LOSE`,`NO ADS, EVER`,`WATCH AND RACE THE WORLD'S BEST RUNS`],a=`'Avenir Next Condensed','Roboto Condensed','Arial Narrow','sans-serif-condensed',Impact,system-ui,sans-serif`,o=`
 .ebs-wro{position:fixed;inset:0;z-index:47;display:grid;place-items:center;background:rgba(5,6,8,.72);
   padding:max(10px,env(safe-area-inset-top,0px)) 16px max(10px,env(safe-area-inset-bottom,0px));box-sizing:border-box;
   -webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;font:800 14px/1.3 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
