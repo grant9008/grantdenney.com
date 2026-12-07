@@ -10,7 +10,7 @@ the Lo-fi Jam, so players' clips should not get claimed (Empty Stretch, added 20
 | midnight_cruiser.mp3 | Midnight Cruiser (album New Peach Radio) | Zane Little Music | https://opengameart.org/content/midnight-cruiser | CC0 1.0 | the menus (the home theme), Hollywood rides (1st) |
 | funky_hiphop_lofi_jam_lowpass.mp3 | Funky Hip Hop Lofi Jam (low-pass version) | omfgdude (OMF-Games) | https://opengameart.org/node/94882 | CC0 1.0 | Hollywood rides (2nd) |
 | empty_stretch.mp3 | Empty Stretch (album New Peach Radio) | Zane Little Music | https://opengameart.org/content/empty-stretch | CC0 1.0 | Sunset rides |
-| reel-raspberry_jam.mp3 | Raspberry Jam (a 45 s cut) | congusbongus | https://opengameart.org/node/118121 | CC0 1.0 | under auto clips only |
+| reel-raspberry_jam.mp3 | Raspberry Jam (a 45 s cut) | congusbongus | https://opengameart.org/node/118121 | CC0 1.0 | under the CLIPS videos only |
 
 **Empty Stretch** is Sunset's ride song since 2026-12-05 (the owner picked it: same composer and album as Midnight
 Cruiser). It is the album version on its page (empty_stretch_1.mp3, 320 kbps / 48 kHz, 5,634,722 bytes), encoded on
